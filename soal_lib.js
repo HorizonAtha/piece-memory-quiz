@@ -818,11 +818,15 @@ soal_kulliyatul = [
     },
 ]
 
-//container to all coal variable
+//container to all soal variable
+
+old_soal_library = [
+      soal_ginjal,soal_enzim,soal_bioteknologi,soal_penyakitseks,soal_organel,soal_sifatbayangan,
+      soal_perpindahanmuatan,soal_adiktif,soal_adiktif2
+] //usused, kelas 9 ini
 
 soal_library = [
-      soal_ginjal,soal_enzim,soal_bioteknologi,soal_penyakitseks,soal_organel,soal_sifatbayangan,
-      soal_perpindahanmuatan,soal_adiktif,soal_adiktif2,soal_sincos,soal_hukumbacaan,soal_kulliyatul
+    soal_sincos,soal_hukumbacaan,soal_kulliyatul
 ]
 
 for (let i = 0; i < soal_library.length; i++) {
@@ -850,7 +854,7 @@ function changeSoalTo(namaSoal,pesanSoal) {
 
 //    PILGAN
 
-pilgan_names = ["Sifat Hukum"]
+pilgan_names = ["Sifat Hukum", "Sistem Periodik Unsur"]
 
 pilgan_sifathukum = [
       {
@@ -876,7 +880,451 @@ pilgan_sifathukum = [
       },
 ]
 
-pilgan_library = [pilgan_sifathukum]
+pilgan_SistemPeriodikUnsur = [
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Menurut Triade Dobereiner, unsur-unsur yang memiliki sifat mirip dikelompokkan ke dalam kelompok yang terdiri atas berapa unsur?",
+        pilgan: ["2 unsur", "3 unsur", "4 unsur", "5 unsur"],
+        kunci: 1
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Dalam Triade Dobereiner, massa atom relatif unsur kedua memiliki hubungan seperti apa dengan unsur pertama dan ketiga?",
+        pilgan: ["Sama dengan jumlah massa atom unsur pertama dan ketiga", "Merupakan selisih massa atom unsur pertama dan ketiga", "Merupakan rata-rata massa atom unsur pertama dan ketiga", "Selalu lebih kecil daripada massa atom unsur pertama"],
+        kunci: 2
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Contoh kelompok unsur yang termasuk Triade Dobereiner adalah ...",
+        pilgan: ["Li, Na, K", "H, He, Li", "C, N, O", "Fe, Co, Ni"],
+        kunci: 0
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Tokoh yang mengemukakan Hukum Oktaf adalah ...",
+        pilgan: ["Dmitri Mendeleev", "Henry Moseley", "Johann Dobereiner", "John Newlands"],
+        kunci: 3
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Menurut Hukum Oktaf Newlands, sifat-sifat unsur akan berulang setiap ... unsur jika disusun berdasarkan kenaikan massa atom.",
+        pilgan: ["5", "7", "8", "10"],
+        kunci: 2
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Newlands menyusun unsur-unsur berdasarkan kenaikan ...",
+        pilgan: ["Nomor atom", "Massa atom relatif", "Jumlah neutron", "Elektron valensi"],
+        kunci: 1
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Tokoh yang menyusun tabel periodik berdasarkan kenaikan massa atom dan pengulangan sifat unsur adalah ...",
+        pilgan: ["John Newlands", "Henry Moseley", "Dmitri Mendeleev", "Niels Bohr"],
+        kunci: 2
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Tabel periodik Mendeleev mengelompokkan unsur-unsur ke dalam ... kolom dan ... baris.",
+        pilgan: ["7 kolom dan 18 baris", "8 kolom dan 12 baris", "18 kolom dan 7 baris", "12 kolom dan 8 baris"],
+        kunci: 1
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Dasar penyusunan tabel periodik modern adalah kenaikan ...",
+        pilgan: ["Massa atom dan jumlah neutron", "Massa atom dan elektron valensi", "Nomor atom dan kemiripan sifat", "Jumlah neutron dan kemiripan massa"],
+        kunci: 2
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Tokoh yang menjadi dasar sistem periodik modern berdasarkan nomor atom adalah ...",
+        pilgan: ["Dmitri Mendeleev", "Henry Moseley", "John Newlands", "Johann Dobereiner"],
+        kunci: 1
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Lajur horizontal pada tabel periodik disebut ...",
+        pilgan: ["Golongan", "Blok", "Periode", "Deret"],
+        kunci: 2
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Lajur vertikal pada tabel periodik disebut ...",
+        pilgan: ["Periode", "Golongan", "Deret", "Kulit"],
+        kunci: 1
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Lajur horizontal atau periode pada sistem periodik modern disusun berdasarkan kenaikan ...",
+        pilgan: ["Nomor atom", "Massa atom", "Jumlah neutron", "Elektronegativitas"],
+        kunci: 0
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Unsur-unsur dalam satu golongan pada tabel periodik umumnya memiliki ...",
+        pilgan: ["Jumlah kulit elektron yang sama", "Nomor atom yang sama", "Kemiripan sifat", "Massa atom yang sama"],
+        kunci: 2
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Sistem periodik modern memiliki jumlah periode sebanyak ...",
+        pilgan: ["6", "7", "8", "9"],
+        kunci: 1
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Sistem periodik modern memiliki jumlah golongan sebanyak ... menurut penomoran IUPAC.",
+        pilgan: ["8", "10", "16", "18"],
+        kunci: 3
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Dalam versi Amerika, golongan A disebut ...",
+        pilgan: ["Golongan transisi", "Golongan utama", "Golongan transisi dalam", "Golongan lantanida"],
+        kunci: 1
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Dalam versi Amerika, golongan B disebut ...",
+        pilgan: ["Golongan utama", "Golongan gas mulia", "Golongan transisi", "Golongan halogen"],
+        kunci: 2
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Dalam penomoran IUPAC, golongan transisi berada pada nomor ...",
+        pilgan: ["1 sampai 2", "2 sampai 8", "3 sampai 12", "13 sampai 18"],
+        kunci: 2
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Golongan utama atau golongan A dalam sistem periodik modern terdiri atas ... golongan.",
+        pilgan: ["6", "7", "8", "10"],
+        kunci: 2
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Golongan transisi atau golongan B dalam sistem periodik modern terdiri atas ... golongan.",
+        pilgan: ["6", "8", "10", "12"],
+        kunci: 1
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Periode suatu unsur dapat ditentukan berdasarkan ...",
+        pilgan: ["Jumlah elektron valensi", "Nomor kulit terbesar", "Jumlah proton dan neutron", "Jumlah subkulit"],
+        kunci: 1
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Golongan suatu unsur pada materi ini dapat ditentukan berdasarkan ...",
+        pilgan: ["Jumlah elektron valensi", "Nomor massa", "Jumlah neutron", "Jumlah kulit elektron"],
+        kunci: 0
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Konfigurasi elektron yang berakhir pada subkulit s termasuk ke dalam ...",
+        pilgan: ["Blok p", "Blok d", "Blok f", "Blok s"],
+        kunci: 3
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Konfigurasi elektron yang berakhir pada subkulit p termasuk ke dalam ...",
+        pilgan: ["Blok s", "Blok p", "Blok d", "Blok f"],
+        kunci: 1
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Konfigurasi elektron yang berakhir pada subkulit d merupakan ciri unsur ...",
+        pilgan: ["Transisi", "Transisi dalam", "Gas mulia", "Halogen"],
+        kunci: 0
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Unsur-unsur transisi dalam adalah unsur yang pengisian elektronnya berakhir pada subkulit ...",
+        pilgan: ["s", "p", "d", "f"],
+        kunci: 3
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Unsur-unsur lantanida memiliki pengisian elektron yang berakhir pada subkulit ...",
+        pilgan: ["3d", "4f", "5f", "6d"],
+        kunci: 1
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Unsur-unsur aktinida memiliki pengisian elektron yang berakhir pada subkulit ...",
+        pilgan: ["4f", "5f", "6f", "3d"],
+        kunci: 1
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Jari-jari atom adalah ...",
+        pilgan: ["Energi untuk melepaskan elektron", "Jarak dari inti hingga kulit terluar", "Kemampuan atom menarik elektron", "Jumlah elektron pada kulit terluar"],
+        kunci: 1
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Menurut materi, unsur yang memiliki jari-jari atom terbesar adalah ...",
+        pilgan: ["Helium", "Fluorin", "Fransium", "Hidrogen"],
+        kunci: 2
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Energi ionisasi adalah energi minimum yang diperlukan untuk ...",
+        pilgan: ["Menerima proton", "Melepaskan satu elektron dari atom netral fase gas", "Menambahkan neutron", "Membentuk ikatan kimia"],
+        kunci: 1
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Pelepasan elektron dari atom netral sehingga terbentuk ion positif disebut proses ...",
+        pilgan: ["Reduksi", "Ionisasi", "Netralisasi", "Polimerisasi"],
+        kunci: 1
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Dalam satu golongan, dari atas ke bawah, energi ionisasi cenderung ...",
+        pilgan: ["Meningkat", "Tetap", "Menurun", "Tidak beraturan"],
+        kunci: 2
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Dalam satu periode, dari kiri ke kanan, energi ionisasi cenderung ...",
+        pilgan: ["Menurun", "Meningkat", "Tetap", "Menjadi nol"],
+        kunci: 1
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Sifat logam berkaitan erat dengan kecenderungan atom untuk ...",
+        pilgan: ["Menerima elektron", "Melepas elektron", "Menerima neutron", "Melepaskan proton"],
+        kunci: 1
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Dalam satu golongan, dari atas ke bawah, sifat logam cenderung ...",
+        pilgan: ["Berkurang", "Bertambah", "Tetap", "Menghilang"],
+        kunci: 1
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Dalam satu periode, dari kiri ke kanan, sifat logam cenderung ...",
+        pilgan: ["Bertambah", "Tetap", "Berkurang", "Tidak berubah"],
+        kunci: 2
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Afinitas elektron adalah energi yang dibebaskan atau diserap ketika atom ...",
+        pilgan: ["Melepaskan proton", "Menerima elektron sehingga terbentuk ion -1", "Melepaskan neutron", "Membentuk ion positif"],
+        kunci: 1
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Dalam satu golongan, dari atas ke bawah, afinitas elektron cenderung ...",
+        pilgan: ["Bertambah", "Berkurang", "Tetap", "Selalu bernilai positif"],
+        kunci: 1
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Dalam satu periode, dari kiri ke kanan, afinitas elektron cenderung ...",
+        pilgan: ["Bertambah", "Berkurang", "Tetap", "Tidak memiliki pola"],
+        kunci: 0
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Semakin negatif nilai afinitas elektron, maka ...",
+        pilgan: ["Semakin kecil kecenderungan menyerap elektron", "Semakin besar kecenderungan menyerap elektron", "Atom semakin mudah melepaskan proton", "Atom semakin tidak stabil"],
+        kunci: 1
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Menurut materi, gas mulia tidak mempunyai harga afinitas elektron karena ...",
+        pilgan: ["Tidak memiliki proton", "Tidak memiliki neutron", "Sudah stabil", "Memiliki jari-jari sangat besar"],
+        kunci: 2
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Keelektronegatifan adalah kemampuan atau kecenderungan suatu atom untuk ...",
+        pilgan: ["Melepaskan proton", "Menarik elektron dari atom lain", "Menerima neutron", "Membentuk ion positif saja"],
+        kunci: 1
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Dalam satu golongan, dari atas ke bawah, keelektronegatifan cenderung ...",
+        pilgan: ["Meningkat", "Menurun", "Tetap", "Menjadi semakin besar"],
+        kunci: 1
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Dalam satu periode, dari kiri ke kanan, keelektronegatifan cenderung ...",
+        pilgan: ["Menurun", "Tetap", "Meningkat", "Tidak memiliki pola"],
+        kunci: 2
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Menurut materi, keelektronegatifan terbesar berada pada golongan ...",
+        pilgan: ["IA", "IIA", "VIIA", "VIIIA"],
+        kunci: 2
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Sifat basa merupakan kecenderungan unsur dalam bentuk oksida atau hidroksidanya untuk menunjukkan sifat ...",
+        pilgan: ["Asam", "Basa", "Netral", "Amfoter saja"],
+        kunci: 1
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Dalam satu golongan, dari atas ke bawah, sifat kebasaan cenderung ...",
+        pilgan: ["Berkurang", "Bertambah", "Tetap", "Menghilang"],
+        kunci: 1
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Dalam satu periode, dari kiri ke kanan, sifat kebasaan cenderung ...",
+        pilgan: ["Bertambah", "Tetap", "Berkurang dan semakin bersifat asam", "Tidak berubah"],
+        kunci: 2
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Sifat reduktor adalah sifat zat yang cenderung ...",
+        pilgan: ["Menerima elektron dan mengalami reduksi", "Melepas elektron dan mengalami oksidasi", "Melepaskan neutron", "Menerima proton saja"],
+        kunci: 1
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Dalam satu golongan, dari atas ke bawah, sifat reduktor cenderung ...",
+        pilgan: ["Menurun", "Meningkat", "Tetap", "Tidak memiliki pola"],
+        kunci: 1
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Dalam satu periode, dari kiri ke kanan, sifat reduktor cenderung ...",
+        pilgan: ["Meningkat", "Tetap", "Menurun", "Menjadi lebih kuat"],
+        kunci: 2
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Kereaktifan unsur logam dalam satu golongan, dari atas ke bawah, cenderung ...",
+        pilgan: ["Menurun", "Meningkat", "Tetap", "Tidak beraturan"],
+        kunci: 1
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Kereaktifan unsur logam dalam satu periode, dari kiri ke kanan, cenderung ...",
+        pilgan: ["Meningkat", "Tetap", "Menurun", "Tidak beraturan"],
+        kunci: 2
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Kereaktifan unsur nonlogam dalam satu golongan, dari atas ke bawah, cenderung ...",
+        pilgan: ["Meningkat", "Menurun", "Tetap", "Tidak beraturan"],
+        kunci: 1
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Kereaktifan unsur nonlogam dalam satu periode, dari kiri ke kanan, cenderung ...",
+        pilgan: ["Menurun", "Tetap", "Meningkat", "Tidak beraturan"],
+        kunci: 2
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Titik leleh dan titik didih unsur logam terutama ditentukan oleh ...",
+        pilgan: ["Gaya Van der Waals", "Ikatan hidrogen", "Ikatan logam", "Ikatan ion"],
+        kunci: 2
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Titik leleh dan titik didih unsur nonlogam terutama ditentukan oleh ...",
+        pilgan: ["Ikatan logam", "Gaya Van der Waals", "Ikatan ion", "Ikatan kovalen jaringan"],
+        kunci: 1
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Dalam satu golongan, dari atas ke bawah, titik leleh dan titik didih unsur logam cenderung ...",
+        pilgan: ["Meningkat", "Menurun", "Tetap", "Selalu meningkat drastis"],
+        kunci: 1
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Dalam satu periode, dari kiri ke kanan, titik leleh dan titik didih unsur logam cenderung ...",
+        pilgan: ["Menurun", "Tetap", "Meningkat", "Tidak berubah"],
+        kunci: 2
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Dalam satu golongan, dari atas ke bawah, titik leleh dan titik didih unsur nonlogam cenderung ...",
+        pilgan: ["Menurun", "Meningkat", "Tetap", "Tidak beraturan"],
+        kunci: 1
+    },
+    {
+        gambar: null,
+        subjek: "Sistem Periodik Unsur",
+        petunjuk: "Dalam satu periode, dari kiri ke kanan, titik leleh dan titik didih unsur nonlogam cenderung ...",
+        pilgan: ["Meningkat", "Tetap", "Menurun", "Tidak beraturan"],
+        kunci: 2
+    }
+];
+
+pilgan_library = [pilgan_sifathukum, pilgan_SistemPeriodikUnsur]
 
 for (let i = 0; i < pilgan_library.length; i++) {
       const p = document.createElement("p");
@@ -896,5 +1344,4 @@ function changePilganTo(namaSoal,pesanSoal) {
       elementIndicator.textContent = "saat ini = " + pesanSoal;
       terminate();
       document.getElementById("buttonStart").click()
-      
 }
