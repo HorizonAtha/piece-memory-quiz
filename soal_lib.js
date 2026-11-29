@@ -1,8 +1,10 @@
 //    ISIAN
-soal_names = [
+old_soal_names = [
       "Ginjal", "Enzim", "Bioteknologi", "Penyakit Seks Wanita", "Organel Sel", 
-      "Sifat Bayangan", "Perpindahan Muatan", "Zat Adiktif", "Zat Adiktif #2", 
-      "Fungsi Trigonometri", "Hukum Bacaan"
+      "Sifat Bayangan", "Perpindahan Muatan", "Zat Adiktif", "Zat Adiktif #2"
+]
+soal_names = [
+      "Fungsi Trigonometri", "AL Kulliyatul Khamsah", "Hukum Bacaan Al-Maidah 48", "Nomor Atom Umum"
 ]
 // pastiin urut!
 
@@ -818,6 +820,93 @@ soal_kulliyatul = [
     },
 ]
 
+soal_nomoratom = [
+    {
+        gambar: null,
+        subjek: "Nomor Atom unsur ini",
+        petunjuk: "H",
+        struktur: ["1"]
+    },
+    {
+        gambar: null,
+        subjek: "Nomor Atom unsur ini",
+        petunjuk: "Cl",
+        struktur: ["17"]
+    },
+    {
+        gambar: null,
+        subjek: "Nomor Atom unsur ini",
+        petunjuk: "C",
+        struktur: ["6"]
+    },
+    {
+        gambar: null,
+        subjek: "Nomor Atom unsur ini",
+        petunjuk: "O",
+        struktur: ["8"]
+    },
+    {
+        gambar: null,
+        subjek: "Nomor Atom unsur ini",
+        petunjuk: "N",
+        struktur: ["7"]
+    },
+    {
+        gambar: null,
+        subjek: "Nomor Atom unsur ini",
+        petunjuk: "P",
+        struktur: ["15"]
+    },
+    {
+        gambar: null,
+        subjek: "Nomor Atom unsur ini",
+        petunjuk: "F",
+        struktur: ["9"]
+    },
+    {
+        gambar: null,
+        subjek: "Nomor Atom unsur ini",
+        petunjuk: "B",
+        struktur: ["5"]
+    },
+    {
+        gambar: null,
+        subjek: "Nomor Atom unsur ini",
+        petunjuk: "Al",
+        struktur: ["13"]
+    },
+    {
+        gambar: null,
+        subjek: "Nomor Atom unsur ini",
+        petunjuk: "Na",
+        struktur: ["11"]
+    },
+    {
+        gambar: null,
+        subjek: "Nomor Atom unsur ini",
+        petunjuk: "Br",
+        struktur: ["35"]
+    },
+    {
+        gambar: null,
+        subjek: "Nomor Atom unsur ini",
+        petunjuk: "Ba",
+        struktur: ["56"]
+    },
+    {
+        gambar: null,
+        subjek: "Nomor Atom unsur ini",
+        petunjuk: "Si",
+        struktur: ["14"]
+    },
+    {
+        gambar: null,
+        subjek: "Nomor Atom unsur ini",
+        petunjuk: "Ca",
+        struktur: ["20"]
+    },
+]
+
 //container to all soal variable
 
 old_soal_library = [
@@ -826,7 +915,7 @@ old_soal_library = [
 ] //usused, kelas 9 ini
 
 soal_library = [
-    soal_sincos,soal_hukumbacaan,soal_kulliyatul
+    soal_sincos,soal_hukumbacaan,soal_kulliyatul, soal_nomoratom
 ]
 
 for (let i = 0; i < soal_library.length; i++) {
